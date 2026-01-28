@@ -1,0 +1,7 @@
+{
+  "name": "OmniCatalog Pro",
+  "description": "A high-end multi-category catalog for Phones, Laptops, Cosmetics, and Furniture with a seamless AI-powered assistant and WhatsApp checkout flow.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
